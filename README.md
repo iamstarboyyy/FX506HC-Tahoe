@@ -1,6 +1,6 @@
 <div align="center">
 
-# ASUS TUF F15 FX506HC Hackintosh
+# ASUS TUF Gaming F15 FX506HC Hackintosh
 
 **OpenCore EFI · macOS Tahoe 26.7.3 · Dual boot with Windows**
 
