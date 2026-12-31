@@ -37,7 +37,7 @@
 | **Laptop** | ASUS TUF Gaming F15 FX506HC |
 | **CPU** | Intel Core i5-11400H (Tiger Lake) |
 | **iGPU** | Intel UHD Graphics `8086:9A68` |
-| **dGPU** | NVIDIA GeForce RTX 3050 |
+| **dGPU** | NVIDIA GeForce RTX 3050 Laptop |
 | **Wireless** | MediaTek MT7921 (Wi-Fi + Bluetooth) |
 | **Ethernet** | Realtek RTL8111 |
 
