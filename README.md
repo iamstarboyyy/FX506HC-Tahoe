@@ -83,6 +83,9 @@ debug=0x100 keepsyms=1 -amfipassbeta -vi2c-force-polling revpatch=sbvmm nvfb=1 n
 
 </details>
 
+> [!IMPORTANT]
+> `amtk_cc=ID` sets the Wi-Fi country code (`ID` = Indonesia). **Change it to your own region** using the two-letter country code, for example `US`, `JP` or `GB`.
+
 ### 1. Intel iGPU: WhateverXe-Graphics 0.4.4
 
 1. These boot arguments are already set:
