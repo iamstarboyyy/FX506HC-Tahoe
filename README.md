@@ -113,10 +113,6 @@ Boot from your backup USB. For NVIDIA, pick **1401: Remove NVIDIA driver** in th
 sudo pmset -a sleep 0 disablesleep 1
 ```
 
-## Audio
-
-macOS Tahoe no longer ships `AppleHDA`, so [SimpleHDA](https://github.com/laobamac/SimpleHDA) is used. Load order: `Lilu` → `AppleALC` → `SimpleHDA` (`MinKernel 25.0.0`).
-
 ## Wi-Fi, Bluetooth and AirDrop
 
 Uses the Tahoe build of [AirportMtkWlan](https://github.com/Arxusion/AirportMtkWlan) 2.4.7:
@@ -152,12 +148,9 @@ Some boot arguments (such as `amfi_get_out_of_my_way=0x1`) lower macOS security.
 
 - [Acidanthera](https://github.com/acidanthera): OpenCore, Lilu, AppleALC, VirtualSMC, BlueToolFixup and other kexts
 - [2001xiaoli](https://github.com/2001xiaoli/Asus-FX506HEB_i5-11400H_Hackintosh): FX506HEB EFI, GT1-patched WhateverXe, SSDT-PNLF, AMFIPass
-- Nanigummadi: FX506 EFI used as a reference
-- [Arxusion](https://github.com/Arxusion/AirportMtkWlan) and contributors: MediaTek Wi-Fi and Bluetooth kexts
-- [laobamac](https://github.com/laobamac/SimpleHDA): SimpleHDA
-- [5T33Z0](https://github.com/5T33Z0/OCLP4Hackintosh): Tahoe audio guide
+- [Nanigummadi](https://github.com/Nanigummadi/ASUS-TUF-F15-FX506HC-Hackintosh-Mac-OS): FX506HC EFI used as a reference
+- [Arxusion](https://github.com/Arxusion/AirportMtkWlan): MediaTek Wi-Fi and Bluetooth kexts
 - [Dortania](https://github.com/dortania): guides and OCLP
-- [VoodooI2C](https://github.com/VoodooI2C/VoodooI2C): trackpad support
 - [ic005k](https://github.com/ic005k/OCAuxiliaryTools): OCAuxiliaryTools
 - [b00t0x](https://github.com/b00t0x/WhateverXe): WhateverXe and [WhateverXe-Graphics](https://github.com/b00t0x/WhateverXe-Graphics)
 - [NullMoth](https://github.com/nullmoth/nvidia-macos-driver): NVIDIA driver
