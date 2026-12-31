@@ -107,13 +107,23 @@ debug=0x100 keepsyms=1 -amfipassbeta -vi2c-force-polling revpatch=sbvmm nvfb=1 n
 
 ### If something breaks
 
-Boot from your backup USB. For NVIDIA, pick **1401: Remove NVIDIA driver** in the OpenCore menu. For Intel graphics, run `uninstall.sh`.
+Boot from your backup USB. For NVIDIA, pick **1401: Remove NVIDIA driver** in the OpenCore menu. For Intel graphics, run `uninstall.sh` as guided in the [WhateverXe-Graphics](https://github.com/b00t0x/WhateverXe-Graphics) repo.
 
 ### Disable sleep
 
 ```
 sudo pmset -a sleep 0 disablesleep 1
 ```
+
+## Audio
+
+macOS Tahoe no longer ships `AppleHDA`, so [SimpleHDA](https://github.com/laobamac/SimpleHDA) is used together with AppleALC.
+
+- Load order: `Lilu` → `AppleALC` → `SimpleHDA` (`MinKernel 25.0.0`)
+- Boot argument: `alcid=56`
+
+> [!NOTE]
+> **No sound? Don't panic.** As noted in the [2001xiaoli repo](https://github.com/2001xiaoli/Asus-FX506HEB_i5-11400H_Hackintosh), force restart the laptop with the power button. After it boots again, audio should work. Save your work first if the system is still running.
 
 ## Wi-Fi, Bluetooth and AirDrop
 
@@ -152,6 +162,8 @@ Some boot arguments (such as `amfi_get_out_of_my_way=0x1`) lower macOS security.
 - [2001xiaoli](https://github.com/2001xiaoli/Asus-FX506HEB_i5-11400H_Hackintosh): FX506HEB EFI, GT1-patched WhateverXe, SSDT-PNLF, AMFIPass
 - [Nanigummadi](https://github.com/Nanigummadi/ASUS-TUF-F15-FX506HC-Hackintosh-Mac-OS): FX506HC EFI used as a reference
 - [Arxusion](https://github.com/Arxusion/AirportMtkWlan): MediaTek Wi-Fi and Bluetooth kexts
+- [laobamac](https://github.com/laobamac/SimpleHDA): SimpleHDA
+- [5T33Z0](https://github.com/5T33Z0/OCLP4Hackintosh): Tahoe audio guide
 - [Dortania](https://github.com/dortania): guides and OCLP
 - [ic005k](https://github.com/ic005k/OCAuxiliaryTools): OCAuxiliaryTools
 - [b00t0x](https://github.com/b00t0x/WhateverXe): WhateverXe and [WhateverXe-Graphics](https://github.com/b00t0x/WhateverXe-Graphics)
