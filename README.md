@@ -39,8 +39,9 @@
 | **iGPU** | Intel UHD Graphics `8086:9A68` |
 | **dGPU** | NVIDIA GeForce RTX 3050 Laptop |
 | **Wireless** | MediaTek MT7921 (Wi-Fi + Bluetooth) |
-| **Storage** | Intel SSD Nvme M.2 512GB |
 | **Ethernet** | Realtek RTL8111 |
+| **Storage** | Intel SSD Nvme M.2 512GB |
+| **RAM** | DDR4 Dual Channel 16GB |
 
 ## Status
 
