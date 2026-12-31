@@ -2,9 +2,9 @@
 
 # ASUS TUF F15 FX506HC Hackintosh
 
-**OpenCore EFI · macOS Tahoe 26.7.2 · Dual boot with Windows**
+**OpenCore EFI · macOS Tahoe 26.7.3 · Dual boot with Windows**
 
-![macOS](https://img.shields.io/badge/macOS-Tahoe_26.7.2-000000?logo=apple)
+![macOS](https://img.shields.io/badge/macOS-Tahoe_26.7.3-000000?logo=apple)
 ![Bootloader](https://img.shields.io/badge/Bootloader-OpenCore-1f6feb)
 ![CPU](https://img.shields.io/badge/CPU-i5--11400H-0071C5?logo=intel)
 ![GPU](https://img.shields.io/badge/GPU-RTX_3050-76B900?logo=nvidia)
